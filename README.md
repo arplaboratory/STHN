@@ -105,8 +105,8 @@ The ``$dataset_name-$datetime-$uuid`` is your **refine_model_folder_name**.
 ## Evaluation
 To evaluate one-stage and two-stage methods, use one of the following scripts:
 ```
-./scripts/local/eval.sbatch
-./scripts/local_larger/eval.sbatch
+./scripts/local/eval_local_sparse_512_extended.sbatch
+./scripts/local_larger/eval_local_sparse_512_extended.sbatch
 ./scripts/local_larger_2/eval_local_sparse_512_extended.sbatch
 ```
 
